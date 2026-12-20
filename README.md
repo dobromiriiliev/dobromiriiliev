@@ -2,11 +2,11 @@
 
 I study computer science at Georgia Tech. I build tools for scientific computing, machine learning and distributed systems.
 
-[**Open the interactive skill tree**](https://dobromiriiliev.github.io/) · [Project index](https://dobromiriiliev.github.io/#work) · [Résumé (PDF)](https://dobromiriiliev.github.io/Dobromir-Iliev-Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/dobiiliev/)
+[**Open the interactive skill tree**](https://dobromiriiliev.github.io/) · [Projects](https://dobromiriiliev.github.io/#work) · [Skills](https://dobromiriiliev.github.io/#skill-index) · [Résumé (PDF)](https://dobromiriiliev.github.io/Dobromir-Iliev-Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/dobiiliev/)
 
-[![Explore my work in a classic desktop window with a rotatable 3D plot and six project folders](https://dobromiriiliev.github.io/preview.png?v=2003)](https://dobromiriiliev.github.io/)
+[![Explore the links between my projects, research, teaching and skills](https://dobromiriiliev.github.io/preview.png?v=network1)](https://dobromiriiliev.github.io/)
 
-I built this portfolio around two of my Mac apps. [Dobi Central](https://dobromiriiliev.github.io/#central) supplied the desktop, landscape and pixel icons. [Soundings Math](https://dobromiriiliev.github.io/#soundings-math) supplied the idea for the 3D plots. Open a folder to see the projects behind it, or select a skill to find where else I used it.
+Follow a skill across projects. [Simulation](https://dobromiriiliev.github.io/#skill-simulation) connects my work on quantum diagnostics, radar and zebrafish propulsion. [C++](https://dobromiriiliev.github.io/#skill-c-plus-plus) connects my compiler, distributed file system and math animation editor.
 
 ## Selected work
 
