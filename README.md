@@ -1,240 +1,34 @@
-
 # Dobromir Iliev
 
-Mathematics & Computing at Georgia Tech.
+I study computer science at Georgia Tech. I build tools for scientific computing, machine learning and distributed systems.
 
-I'm interested in scientific computing, systems, and the mathematics behind them. I've worked on everything from quantum simulation and computational pathology to distributed storage and HPC. Right now I'm studying real analysis and abstract algebra, and I'm curious about quantitative finance.
+[**Explore my interactive skill tree**](https://dobromiriiliev.github.io/) &nbsp; · &nbsp; [All work](https://dobromiriiliev.github.io/#work) &nbsp; · &nbsp; [Résumé (PDF)](https://dobromiriiliev.github.io/Dobromir-Iliev-Resume.pdf) &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/dobiiliev/)
 
-[Email](mailto:dobromiriiliev@gmail.com) · [LinkedIn](https://www.linkedin.com/in/dobromir-iliev-1ba09b23b/)
-
----
-
-## A map of what I've worked on
-
-This is meant to be explored rather than read top to bottom. Open a branch to see how the subjects connect; open a subtopic for more detail. Everything expands **on this page**.
-
-<details>
-<summary><strong>01 · Mathematics</strong> — foundations, probability, and algebra</summary>
-
-```mermaid
-flowchart LR
-  M["Mathematics"] --> LA["Linear algebra"]
-  M --> CALC["Calculus / ODEs"]
-  M --> PROB["Probability / statistics"]
-  M --> ALG["Abstract algebra"]
-  M --> RA["Real analysis"]
-  LA --> SIM["Numerical methods"]
-  PROB --> BAYES["Bayesian inference"]
-  ALG --> QUANTUM["Quantum models"]
-  classDef hub fill:#172b44,stroke:#7896b3,color:#ffffff;
-  classDef leaf fill:#f1f5f9,stroke:#a9b9c8,color:#263747;
-  class M hub;
-  class LA,CALC,PROB,ALG,RA,SIM,BAYES,QUANTUM leaf;
-```
-
-<details>
-<summary>Linear algebra and applied mathematics</summary>
-
-- Vector spaces, eigenvalues, linear transformations, and matrix methods.
-- Multivariable calculus, differential equations, and dynamical models.
-- [1554 Visual Companion](https://github.com/dobromiriiliev/1554-Visual-Companion): Manim-based visualizations of linear algebra concepts.
-
-</details>
-
-<details>
-<summary>Probability, statistics, and inference</summary>
-
-- Conditional probability, independence, random variables, and discrete distributions.
-- Monte Carlo experiments, random-number reproducibility, and stochastic variability.
-- Bayesian inference, posterior updates, and information-gain optimization in Q-Scope.
-
-</details>
-
-<details>
-<summary>Proofs and algebra</summary>
-
-- Proof techniques, induction, modular arithmetic, and combinatorics.
-- Group actions, stabilizers, conjugacy, homomorphisms, Burnside's lemma, and Sylow's theorems.
-- Currently learning: real analysis and abstract algebra.
-
-</details>
-
-</details>
-
-<details>
-<summary><strong>02 · Computer systems</strong> — architecture, compilers, concurrency, distributed software</summary>
-
-```mermaid
-flowchart LR
-  S["Computer systems"] --> ARCH["Architecture"]
-  S --> OS["Linux / POSIX"]
-  S --> COMP["Compilers"]
-  S --> DIST["Distributed systems"]
-  S --> HPC["HPC"]
-  ARCH --> LC["LC-3 / FSMs"]
-  OS --> IPC["RelayIPC"]
-  COMP --> HELIX["Helix Compiler"]
-  DIST --> ATLAS["AtlasFS"]
-  HPC --> SLURM["Slurm / GPU workflows"]
-  classDef hub fill:#172b44,stroke:#7896b3,color:#ffffff;
-  classDef leaf fill:#f1f5f9,stroke:#a9b9c8,color:#263747;
-  class S hub;
-  class ARCH,OS,COMP,DIST,HPC,LC,IPC,HELIX,ATLAS,SLURM leaf;
-```
-
-<details>
-<summary>Computer architecture and low-level programming</summary>
-
-- Digital logic, state machines, sequential circuits, memory, and the LC-3 ISA.
-- C, C++, Python, Unix tooling, and debugging.
-
-</details>
-
-<details>
-<summary>Compilers and operating systems</summary>
-
-- **Helix Compiler:** lexing, parsing, ASTs, symbol tables, intermediate representation, control-flow lowering, and optimization.
-- **RelayIPC:** `fork`, `exec`, pipes, shared memory, semaphores, Unix-domain sockets, and resource cleanup.
-
-</details>
-
-<details>
-<summary>Distributed systems and high-performance computing</summary>
-
-- **AtlasFS:** chunked storage, metadata management, TCP message framing, replication, heartbeats, and replica recovery.
-- **NVIDIA AI Makerspace / GT VIP:** Linux GPU/CPU batch workflows with Slurm.
-- **Sandia:** scientific computing workflows and reproducibility across Linux HPC environments.
-
-</details>
-
-</details>
-
-<details>
-<summary><strong>03 · Scientific computing & physics</strong> — simulation, numerical experiments, quantum systems</summary>
-
-```mermaid
-flowchart LR
-  SCI["Scientific computing"] --> NUM["Numerical methods"]
-  SCI --> PHY["Physics models"]
-  SCI --> REPRO["Reproducibility"]
-  NUM --> MC["Monte Carlo"]
-  PHY --> CFD["Fluid dynamics"]
-  PHY --> Q["Quantum simulation"]
-  PHY --> RAD["Radar modeling"]
-  REPRO --> CI["Verification / CI"]
-  classDef hub fill:#172b44,stroke:#7896b3,color:#ffffff;
-  classDef leaf fill:#f1f5f9,stroke:#a9b9c8,color:#263747;
-  class SCI hub;
-  class NUM,PHY,REPRO,MC,CFD,Q,RAD,CI leaf;
-```
-
-<details>
-<summary>Numerical experiments and reproducibility</summary>
-
-- Monte Carlo simulation, deterministic random-number generation, and CPU/GPU workflow reproducibility at Sandia.
-- Performance measurement, regression tests, and numerical variability checks at GTRI.
-- Linux, Python, Bash, NumPy, SciPy, and scientific batch computing.
-
-</details>
-
-<details>
-<summary>Computational physics and quantum systems</summary>
-
-- [Q-Scope](https://github.com/dobromiriiliev/qscope): transverse-field Ising model, finite-shot simulation, particle posteriors, and expected information gain.
-- [Zebrafish propulsion](https://github.com/dobromiriiliev/An-Innovative-Energy-Efficient-Biomimetic-Propulsion-System-for-Submersibles-Derived-from-Zebrafish): computational modeling of bio-inspired underwater propulsion; [IEEE publication](https://ieeexplore.ieee.org/document/10947443).
-- Physics I/II teaching: mechanics and electromagnetism.
-
-</details>
-
-</details>
-
-<details>
-<summary><strong>04 · Machine learning & inference</strong> — images, retrieval, adaptive experiments</summary>
-
-```mermaid
-flowchart LR
-  ML["ML and inference"] --> VISION["Computer vision"]
-  ML --> RETR["Retrieval systems"]
-  ML --> BAYES["Bayesian learning"]
-  ML --> TIME["Forecasting"]
-  VISION --> UNET["U-Net / DenseNet"]
-  VISION --> FMRI["fMRI / BCI"]
-  RETR --> FAISS["FAISS / Qdrant"]
-  BAYES --> QSCOPE["Q-Scope"]
-  classDef hub fill:#172b44,stroke:#7896b3,color:#ffffff;
-  classDef leaf fill:#f1f5f9,stroke:#a9b9c8,color:#263747;
-  class ML hub;
-  class VISION,RETR,BAYES,TIME,UNET,FMRI,FAISS,QSCOPE leaf;
-```
-
-<details>
-<summary>Image analysis and neuroscience</summary>
-
-- **Emory:** U-Net segmentation and DenseNet classification for computational pathology; QuPath and paquo automation.
-- **Rahnev Lab:** deep-learning methods applied to fMRI analysis and noninvasive brain-computer interface research.
-
-</details>
-
-<details>
-<summary>Data, retrieval, and active learning</summary>
-
-- **IBM Granite:** data validation, REST APIs, retrieval pipelines, FAISS, Qdrant, and reproducible deployment tooling.
-- **Q-Scope:** particle-based posterior inference, experiment selection, and adaptive calibration of quantum models.
-- Forecasting pipelines, statistical modeling, and benchmarking.
-
-</details>
-
-</details>
-
-<details>
-<summary><strong>05 · Research & projects</strong> — where I've applied these ideas</summary>
-
-<details>
-<summary>Research and engineering</summary>
-
-- **Sandia National Laboratories:** HPC automation and random-number reproducibility.
-- **Emory University:** computational pathology and medical image analysis.
-- **IBM Granite:** machine-learning infrastructure, retrieval, and forecasting.
-- **Georgia Tech Rahnev Lab:** fMRI and BCI research.
-- **Georgia Tech Research Institute:** radar simulation, testing, and numerical verification.
-- **NVIDIA AI Makerspace:** GPU and CPU computing on Linux clusters.
-- **Georgia Tech:** teaching assistant for mechanics and electromagnetism.
-
-</details>
-
-<details>
-<summary>Open-source and personal projects</summary>
-
-- **[Q-Scope](https://github.com/dobromiriiliev/qscope):** active Bayesian diagnostics for Hamiltonian drift.
-- **[Zebrafish-inspired propulsion](https://github.com/dobromiriiliev/An-Innovative-Energy-Efficient-Biomimetic-Propulsion-System-for-Submersibles-Derived-from-Zebrafish):** biologically inspired underwater propulsion. [IEEE paper](https://ieeexplore.ieee.org/document/10947443).
-- **Helix Compiler:** multi-stage compiler and optimization passes.
-- **AtlasFS:** distributed file storage, replication, and failure recovery.
-- **RelayIPC:** multiprocess communications with POSIX primitives.
-- **[1554 Visual Companion](https://github.com/dobromiriiliev/1554-Visual-Companion):** linear algebra visualizations with Manim.
-
-</details>
-
-</details>
-
-<details>
-<summary><strong>06 · Learning next</strong> — quantitative finance, systems, scientific software</summary>
-
-- **Quantitative finance:** stochastic processes, time-series analysis, numerical optimization, and statistical models.
-- **Distributed systems:** consistency, concurrency, fault tolerance, and scalable infrastructure.
-- **Scientific software:** higher-performance numerical algorithms, reproducible experiments, and simulation frameworks.
-
-These are directions I'm exploring, rather than claims of prior expertise.
-
-</details>
-
----
+[![Open the interactive map of my work in scientific computing, systems, machine learning, developer tools, teaching and applied math](https://dobromiriiliev.github.io/preview.png)](https://dobromiriiliev.github.io/)
 
 ## Selected work
 
-**[Q-Scope](https://github.com/dobromiriiliev/qscope)** — Bayesian experiment selection for diagnosing drift in quantum systems, built with Qiskit.
+**[Q-Scope](https://dobromiriiliev.github.io/#qscope)** — I built the quantum simulation and inference loop for a diagnostic that chooses what to measure next. [Repository](https://github.com/dobromiriiliev/qscope) · [My contribution](https://github.com/dobromiriiliev/qscope/blob/main/TEAM.md)
 
-**[Zebrafish-inspired biomimetic propulsion](https://github.com/dobromiriiliev/An-Innovative-Energy-Efficient-Biomimetic-Propulsion-System-for-Submersibles-Derived-from-Zebrafish)** — computational approaches to bio-inspired underwater propulsion. [IEEE paper](https://ieeexplore.ieee.org/document/10947443).
+**[AtlasFS](https://dobromiriiliev.github.io/#atlasfs)** — I built a coordinator that tracks replicas of file chunks across storage nodes and reroutes requests when a node stops responding.
 
-I'm interested in collaborating on open-source scientific computing, numerical software, and research infrastructure.
+**[Zebrafish propulsion](https://dobromiriiliev.github.io/#zebrafish)** — We studied how zebrafish swim and built a submersible that translates aspects of their movement into motor control. [IEEE paper](https://doi.org/10.1109/UT61067.2025.10947443) · [Repository](https://github.com/dobromiriiliev/An-Innovative-Energy-Efficient-Biomimetic-Propulsion-System-for-Submersibles-Derived-from-Zebrafish)
 
-<sub>he/him · ambidextrous</sub>
+**[MATH 1554 Visual Companion](https://dobromiriiliev.github.io/#companion)** — I made 42 animated scenes for the first chapter of Georgia Tech’s introductory linear algebra course. [Repository](https://github.com/dobromiriiliev/1554-Visual-Companion) · [Course map](https://github.com/dobromiriiliev/1554-Visual-Companion/blob/main/course_map.yaml)
+
+## Explore by field
+
+| Field | Projects and experience |
+| --- | --- |
+| [Scientific computing](https://dobromiriiliev.github.io/#physics) | [Q-Scope](https://dobromiriiliev.github.io/#qscope) · [Spectroscopy](https://dobromiriiliev.github.io/#spectroscopy) · [Radar simulation](https://dobromiriiliev.github.io/#radar) · [Zebrafish](https://dobromiriiliev.github.io/#zebrafish) |
+| [Systems](https://dobromiriiliev.github.io/#systems) | [Helix](https://dobromiriiliev.github.io/#helix) · [AtlasFS](https://dobromiriiliev.github.io/#atlasfs) · [RelayIPC](https://dobromiriiliev.github.io/#relayipc) · [AI Makerspace](https://dobromiriiliev.github.io/#makerspace) |
+| [Machine learning](https://dobromiriiliev.github.io/#learning) | [IBM Granite](https://dobromiriiliev.github.io/#ibm) · [Pathology](https://dobromiriiliev.github.io/#emory) · [Rahnev Lab](https://dobromiriiliev.github.io/#rahnev) · [Soundings](https://dobromiriiliev.github.io/#soundings) |
+| [Developer tools](https://dobromiriiliev.github.io/#tools) | [Relay](https://dobromiriiliev.github.io/#relay) · [Token Lens](https://dobromiriiliev.github.io/#lens) · [Screen Pilot](https://dobromiriiliev.github.io/#pilot) · [Dual Capture](https://dobromiriiliev.github.io/#capture) |
+| [Teaching & media](https://dobromiriiliev.github.io/#teaching) | [MATH 1554](https://dobromiriiliev.github.io/#companion) · [Physics labs](https://dobromiriiliev.github.io/#physics-ta) · [Developer Club](https://dobromiriiliev.github.io/#club) · [Dobi Games](https://dobromiriiliev.github.io/#dobi) |
+| [Applied math](https://dobromiriiliev.github.io/#math) | [Protein folding](https://dobromiriiliev.github.io/#folding) · [Sandia](https://dobromiriiliev.github.io/#sandia) · [Shadowboxing](https://dobromiriiliev.github.io/#shadowboxing) · [Bloomberg](https://dobromiriiliev.github.io/#bloomberg) |
+
+## Publication
+
+A. Goyal, D. Iliev and R. Guardado. [A Novel Underwater Biomimetic Propulsion System Derived from Zebrafish Neurological Analysis](https://doi.org/10.1109/UT61067.2025.10947443). *IEEE Underwater Technology*, 2025.
+
+[More about me](https://dobromiriiliev.github.io/#about) · [How I built this map](https://github.com/dobromiriiliev/dobromiriiliev.github.io)
