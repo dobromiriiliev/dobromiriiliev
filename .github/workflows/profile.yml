@@ -1,0 +1,40 @@
+name: Refresh portfolio README
+on:
+  schedule:
+    - cron: '38 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: public-profile
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+      - name: Fetch the published profile and verify its source
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          site=dobromiriiliev/dobromiriiliev.github.io
+          curl --fail --silent --show-error --retry 3 --max-time 35 "https://dobromiriiliev.github.io/github-profile.md?run=$GITHUB_RUN_ID" -o "$RUNNER_TEMP/profile.md"
+          gh api -H 'Accept: application/vnd.github.raw+json' "repos/$site/contents/docs/github-profile.md?ref=main" > "$RUNNER_TEMP/source.md"
+          cmp "$RUNNER_TEMP/profile.md" "$RUNNER_TEMP/source.md"
+          grep -Fxq '# Dobromir Iliev' "$RUNNER_TEMP/profile.md"
+          grep -Fq 'https://dobromiriiliev.github.io/Dobromir-Iliev-Resume.pdf' "$RUNNER_TEMP/profile.md"
+          cp "$RUNNER_TEMP/profile.md" README.md
+      - name: Update the README only when it changed
+        run: |
+          if git diff --quiet -- README.md; then
+            echo 'Profile is current.'
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add README.md
+          git commit -m 'Sync public projects from my published portfolio'
+          git push origin HEAD:main

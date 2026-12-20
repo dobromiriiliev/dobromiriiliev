@@ -4,9 +4,18 @@ I study computer science at Georgia Tech. I build tools for scientific computing
 
 [**Open the interactive skill tree**](https://dobromiriiliev.github.io/) · [Projects](https://dobromiriiliev.github.io/#work) · [Skills](https://dobromiriiliev.github.io/#skill-index) · [Résumé (PDF)](https://dobromiriiliev.github.io/Dobromir-Iliev-Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/dobiiliev/)
 
-[![Explore the links between my projects, research, teaching and skills](https://dobromiriiliev.github.io/preview.png?v=network1)](https://dobromiriiliev.github.io/)
+[![Follow my work from programming foundations into systems, AI, modeling and media](https://dobromiriiliev.github.io/preview.png?v=e932ea131c05)](https://dobromiriiliev.github.io/)
 
-Follow a skill across projects. [Simulation](https://dobromiriiliev.github.io/#skill-simulation) connects my work on quantum diagnostics, radar and zebrafish propulsion. [C++](https://dobromiriiliev.github.io/#skill-c-plus-plus) connects my compiler, distributed file system and math animation editor.
+I grouped my work by concepts from [Georgia Tech’s CS curriculum](https://catalog.gatech.edu/programs/computer-science-bs/). These are examples of where I use the ideas, independent of my course history.
+
+| Path | Concepts and examples |
+| --- | --- |
+| Systems | [Computer organization](https://dobromiriiliev.github.io/#cs2110) → [Systems and networks](https://dobromiriiliev.github.io/#cs2200) → [Operating systems](https://dobromiriiliev.github.io/#cs3210) |
+| AI | [Search and reasoning](https://dobromiriiliev.github.io/#cs3600) → [Machine learning](https://dobromiriiliev.github.io/#cs4641) → [Deep learning](https://dobromiriiliev.github.io/#cs4644) |
+| Modeling | [Linear algebra](https://dobromiriiliev.github.io/#math1554) → [Computational models](https://dobromiriiliev.github.io/#cx4140) → [Simulation](https://dobromiriiliev.github.io/#cx4230) |
+| Media | [Software design](https://dobromiriiliev.github.io/#cs2340) → [Computer graphics](https://dobromiriiliev.github.io/#cs3451) → [Data visualization](https://dobromiriiliev.github.io/#cs4460) |
+
+
 
 ## Selected work
 
