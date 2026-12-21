@@ -26,15 +26,23 @@ jobs:
           cmp "$RUNNER_TEMP/profile.md" "$RUNNER_TEMP/source.md"
           grep -Fxq '# Dobromir Iliev' "$RUNNER_TEMP/profile.md"
           grep -Fq 'https://dobromiriiliev.github.io/Dobromir-Iliev-Resume.pdf' "$RUNNER_TEMP/profile.md"
-          cp "$RUNNER_TEMP/profile.md" README.md
+          # Merge only changes since the last published source. Keep personal edits.
+          test -f README.md && test ! -L README.md
+          test -f .github/profile-source.md && test ! -L .github/profile-source.md
+          if ! git merge-file -p README.md .github/profile-source.md "$RUNNER_TEMP/profile.md" > "$RUNNER_TEMP/merged.md"; then
+            echo "::error::Manual profile edits overlap a portfolio update. Both files have been left unchanged."
+            exit 1
+          fi
+          cp "$RUNNER_TEMP/merged.md" README.md
+          cp "$RUNNER_TEMP/profile.md" .github/profile-source.md
       - name: Update the README only when it changed
         run: |
-          if git diff --quiet -- README.md; then
+          if git diff --quiet -- README.md .github/profile-source.md; then
             echo 'Profile is current.'
             exit 0
           fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add README.md
+          git add README.md .github/profile-source.md
           git commit -m 'Sync public projects from my published portfolio'
           git push origin HEAD:main
